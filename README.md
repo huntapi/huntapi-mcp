@@ -1,5 +1,7 @@
 # HuntAPI MCP Server
 
+[![huntapi/huntapi-mcp MCP server](https://glama.ai/mcp/servers/huntapi/huntapi-mcp/badges/score.svg)](https://glama.ai/mcp/servers/huntapi/huntapi-mcp)
+
 Official [Model Context Protocol](https://modelcontextprotocol.io) server for the [HuntAPI](https://www.huntapi.com) media download API.
 
 Download video and audio from public media URLs, or extract their metadata, with one async REST API.
